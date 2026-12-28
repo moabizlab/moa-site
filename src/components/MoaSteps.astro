@@ -1,0 +1,26 @@
+---
+// Model → Optimize → Accelerate 를 세 단계 상승으로 표현한 그림
+const { dark = false } = Astro.props;
+const c = dark
+  ? { base: '#34486F', b1: '#22365E', b2: '#2B4170', b3: '#FFFFFF', t1: '#FFFFFF', s1: '#9FB0CC', t3: '#1A2B4C', s3: '#64748B' }
+  : { base: '#DCE2EC', b1: '#EEF2F7', b2: '#DCE4F0', b3: '#1A2B4C', t1: '#1A2B4C', s1: '#64748B', t3: '#FFFFFF', s3: '#B9C3D6' };
+---
+<svg class="moa-steps" viewBox="0 0 520 400" role="img" aria-label="Model, Optimize, Accelerate 세 단계">
+  <line x1="20" y1="372" x2="500" y2="372" stroke={c.base} stroke-width="1.5" />
+  <rect x="40" y="252" width="134" height="120" rx="10" fill={c.b1} />
+  <rect x="193" y="172" width="134" height="200" rx="10" fill={c.b2} />
+  <rect x="346" y="72" width="134" height="300" rx="10" fill={c.b3} />
+  <polyline points="107,222 260,142 413,42" fill="none" stroke="#E05A36" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="107" cy="222" r="6" fill="#E05A36" /><circle cx="260" cy="142" r="6" fill="#E05A36" /><circle cx="413" cy="42" r="8" fill="#E05A36" />
+  <g font-family="inherit">
+    <text x="58" y="296" font-size="30" font-weight="700" fill="#E05A36">M</text>
+    <text x="58" y="324" font-size="17" font-weight="600" fill={c.t1}>Model</text>
+    <text x="58" y="348" font-size="13" fill={c.s1}>방향을 세우고</text>
+    <text x="211" y="216" font-size="30" font-weight="700" fill="#E05A36">O</text>
+    <text x="211" y="244" font-size="17" font-weight="600" fill={c.t1}>Optimize</text>
+    <text x="211" y="268" font-size="13" fill={c.s1}>실행을 다듬고</text>
+    <text x="364" y="116" font-size="30" font-weight="700" fill="#E05A36">A</text>
+    <text x="364" y="144" font-size="17" font-weight="600" fill={c.t3}>Accelerate</text>
+    <text x="364" y="168" font-size="13" fill={c.s3}>성장을 앞당깁니다</text>
+  </g>
+</svg>

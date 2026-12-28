@@ -1,4 +1,4 @@
-# 솔스톤파트너스 홈페이지
+# 모아경영연구소 (MOA Business Lab) 홈페이지
 
 - 게이트웨이 `/` → 국문 `/ko/` · 영문 `/en/`
 - 사이트: Astro 정적 사이트 → GitHub Actions(`.github/workflows/deploy.yml`)가 저장소 변경 시 자동 빌드 → GitHub Pages로 배포
@@ -10,9 +10,9 @@
 | 관리 화면 메뉴 | 파일 |
 | --- | --- |
 | 활동 소식 · 공지 | `src/content/news/*.md` |
-| 포트폴리오 · 데모데이 · 공고 | `src/data/portfolio.json` · `demoday.json` · `announcements.json` |
-| 리더십 · 전문위원 · 협력기관 | `src/data/leadership.json` · `experts.json` · `partners.json` |
-| 회사 정보 · 사업영역 · 연혁 · 실적 · 교육 · FAQ · 영문 문구 | `src/data/*.json` |
+| 수행 사례 · 공고 | `src/data/cases.json` · `announcements.json` |
+| 전문가 | `src/data/leadership.json` |
+| 회사 정보 · 컨설팅 서비스 · 수행 방식 · 연혁 · 실적 · 교육 · FAQ · 영문 문구 | `src/data/*.json` |
 | 사진 · 로고 · 문서 | `public/uploads/` |
 
 대괄호 `[ ]`로 시작하는 값은 아직 채우지 않은 자리입니다. `회사 기본정보 → 미리보기 표시 켜기`를 끄면 노란 표시가 사라집니다.

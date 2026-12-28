@@ -1,41 +1,23 @@
 [
   {
-    "name": "한용복",
-    "nameEn": "[Yongbok Han]",
-    "titleKo": "CEO",
-    "titleEn": "Chief Executive Officer",
-    "photo": "",
-    "bioKo": "[약력 3~4줄]",
-    "bioEn": "",
-    "instructor": true
-  },
-  {
     "name": "권혁",
     "nameEn": "Hyuk Kwon",
-    "titleKo": "운영책임연구원",
-    "titleEn": "Head of Operations",
-    "photo": "",
-    "bioKo": "경영지도사(마케팅) · 창업보육매니저\nLG전자 H&A사업부 상품기획 · 제품개발\n코웨이 키친가전 상품기획\n[약력 보완]",
+    "titleKo": "대표 · 경영지도사",
+    "titleEn": "CEO · Certified Management Consultant",
+    "roleKo": "경영전략 · 마케팅 · 상품기획 · 창업",
+    "photo": "/uploads/people/kwon-hyuk.jpg",
+    "bioKo": "경영지도사 · 창업보육매니저 · 산업안전기사\n한국경영기술지도사회 중부지회 이사\nLG전자 H&A사업부 제품개발 · 상품기획 (2014~2021)\n코웨이 가전 상품기획 (2021~2025)\n중소벤처기업부 비즈니스지원단 현장클리닉 위원\n경기대진테크노파크 경영기술전문위원 · 서울 RISE센터 전문가 위원\n연세대학교 미래창업지원단 전문 멘토 · 모두의 창업 책임멘토\n정선 507미술관 정부지원사업 협업 · 경영 컨설팅\n저서 Zero to Customer 시리즈 4권 (공저, Amazon)\n인하대학교 기계공학과",
     "bioEn": "",
     "instructor": true
   },
   {
     "name": "안병훈",
-    "nameEn": "[Byunghoon Ahn]",
-    "titleKo": "CFO",
-    "titleEn": "Chief Financial Officer",
-    "photo": "",
-    "bioKo": "[약력 3~4줄]",
-    "bioEn": "",
-    "instructor": true
-  },
-  {
-    "name": "김진혁",
-    "nameEn": "[Jinhyuk Kim]",
-    "titleKo": "기술 및 영업이사",
-    "titleEn": "Director of Technology & Sales",
-    "photo": "",
-    "bioKo": "[약력 3~4줄]",
+    "nameEn": "Byeonghoon Ahn",
+    "titleKo": "CSO · 경영학 박사",
+    "titleEn": "Chief Strategy Officer · Ph.D.",
+    "roleKo": "전략 · 수출 통상 · 마케팅 · 재무",
+    "photo": "/uploads/people/ahn-byeonghoon.jpg",
+    "bioKo": "경영학 박사 (한양대학교, 생산서비스경영)\n경영지도사 · CMC(국제공인 경영컨설턴트) · PMP · SHRM-SCP\n前 동국제강 (철강 산업 22년: 품질, 영업 · 수요개발, 국제통상, 마케팅)\n前 동국인터내셔널(미국법인) CFO (2022~2025)\n미국 232조, 반덤핑 · 상계관세 등 통상 대응 실무\nISO 9001 · 14001 · 45001 인증심사원 · KS 인증심사원\n중소기업기술정보진흥원 · 경기도경제과학진흥원 평가위원, 창업진흥원 전담멘토\nOikos University · CU University 강의\n저서 Zero to Customer 시리즈 4권 (공저, Amazon)\n성균관대학교 경영전문대학원 석사 (마케팅)",
     "bioEn": "",
     "instructor": true
   }

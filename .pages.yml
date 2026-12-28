@@ -40,48 +40,21 @@ content:
           - { name: summary, label: "한 줄 요약", type: text }
           - { name: body, label: "본문", type: rich-text }
 
-      - name: portfolio
-        label: "포트폴리오 기업"
+      - name: cases
+        label: "수행 사례"
         type: file
-        path: src/data/portfolio.json
+        path: src/data/cases.json
         format: json
         list: true
         fields:
-          - { name: name, label: "기업명", type: string, required: true }
-          - { name: nameEn, label: "기업명 (영문)", type: string }
-          - { name: sector, label: "섹터", type: string, description: "예: AI, 바이오, 이커머스, 소부장 — 같은 섹터끼리 필터로 묶입니다" }
-          - { name: sectorEn, label: "섹터 (영문)", type: string }
-          - name: logo
-            label: "로고"
-            type: image
-            options: { path: public/uploads/portfolio }
-          - { name: oneLineKo, label: "한 줄 소개", type: string }
-          - { name: oneLineEn, label: "한 줄 소개 (영문)", type: string }
-          - { name: supportKo, label: "지원 내용", type: string }
+          - { name: client, label: "기업명 (익명 가능 — 예: 제조업 A사)", type: string, required: true }
+          - { name: industry, label: "업종", type: string }
+          - { name: service, label: "컨설팅 분야", type: string }
           - { name: year, label: "연도", type: string }
-          - { name: url, label: "웹사이트", type: string }
-          - { name: featured, label: "메인 · 영문에 노출", type: boolean, description: "최대 6개까지 노출됩니다" }
-          - name: loi
-            label: "투자의향서 · MOU 이미지/파일"
-            type: file
-            options: { path: public/uploads/docs }
-
-      - name: demoday
-        label: "IR 데모데이"
-        type: file
-        path: src/data/demoday.json
-        format: json
-        list: true
-        fields:
-          - { name: round, label: "회차", type: string }
-          - { name: date, label: "날짜", type: string, description: "예: 2026-12-12" }
-          - { name: title, label: "제목", type: string }
-          - { name: companies, label: "참가 기업", type: string }
-          - { name: summary, label: "요약", type: text }
-          - name: photos
-            label: "사진"
-            type: image
-            options: { path: public/uploads/news, multiple: { max: 12 } }
+          - { name: problem, label: "의뢰 당시의 문제", type: text }
+          - { name: approach, label: "수행 내용", type: text }
+          - { name: result, label: "결과", type: text }
+          - { name: featured, label: "메인에 노출", type: boolean }
 
       - name: announcements
         label: "지원사업 공고 (자동 수집)"
@@ -103,11 +76,11 @@ content:
               - { name: region, label: "지역", type: string }
 
   - name: people
-    label: "사람 · 기관"
+    label: "사람"
     type: group
     items:
       - name: leadership
-        label: "리더십"
+        label: "전문가"
         type: file
         path: src/data/leadership.json
         format: json
@@ -117,6 +90,7 @@ content:
           - { name: nameEn, label: "이름 (영문)", type: string }
           - { name: titleKo, label: "직책", type: string }
           - { name: titleEn, label: "직책 (영문)", type: string }
+          - { name: roleKo, label: "담당 분야", type: string }
           - name: photo
             label: "사진"
             type: image
@@ -124,54 +98,6 @@ content:
           - { name: bioKo, label: "약력", type: text, description: "줄바꿈이 그대로 표시됩니다" }
           - { name: bioEn, label: "약력 (영문)", type: text }
           - { name: instructor, label: "강사진에 표시", type: boolean }
-
-      - name: experts
-        label: "전문위원 · 분과"
-        type: file
-        path: src/data/experts.json
-        format: json
-        fields:
-          - name: sectors
-            label: "전문 분과"
-            type: object
-            list: true
-            fields:
-              - { name: ko, label: "분과명", type: string }
-              - { name: en, label: "분과명 (영문)", type: string }
-          - name: people
-            label: "전문위원"
-            type: object
-            list: true
-            fields:
-              - { name: name, label: "이름", type: string }
-              - { name: sector, label: "분과", type: string, description: "위 '전문 분과'의 분과명과 똑같이 입력" }
-              - { name: title, label: "직함 · 소속", type: string }
-              - name: photo
-                label: "사진"
-                type: image
-                options: { path: public/uploads/people }
-              - { name: bio, label: "약력", type: text }
-              - { name: instructor, label: "강사진에 표시", type: boolean }
-
-      - name: partners
-        label: "협력기관 · MOU"
-        type: file
-        path: src/data/partners.json
-        format: json
-        list: true
-        fields:
-          - { name: name, label: "기관명", type: string, required: true }
-          - name: type
-            label: "유형"
-            type: select
-            options:
-              values: [VC, AC, 회계, 특허, 법무, 연구기관, 공공기관, 대학, 컨소시엄]
-          - name: logo
-            label: "로고"
-            type: image
-            options: { path: public/uploads/partners }
-          - { name: url, label: "웹사이트", type: string }
-          - { name: since, label: "협약일", type: string }
 
   - name: pages
     label: "페이지 내용"
@@ -187,9 +113,9 @@ content:
           - { name: nameEn, label: "회사명 (영문)", type: string }
           - { name: representative, label: "대표자", type: string }
           - { name: bizNo, label: "사업자등록번호", type: string }
-          - { name: addressKo, label: "주소", type: string }
+          - { name: addressKo, label: "주소 (비워두면 주소와 오시는 길을 표시하지 않음)", type: string }
           - { name: addressEn, label: "주소 (영문)", type: string }
-          - { name: phone, label: "대표 전화 (070)", type: string }
+          - { name: phone, label: "대표 전화 (비워두면 표시하지 않음)", type: string }
           - { name: phoneEn, label: "대표 전화 (국제 표기)", type: string }
           - { name: email, label: "대표 이메일", type: string }
           - { name: hours, label: "운영 시간", type: string }
@@ -199,46 +125,102 @@ content:
           - { name: threads, label: "스레드 주소", type: string }
           - { name: youtube, label: "유튜브 주소", type: string }
           - { name: blog, label: "블로그 주소", type: string }
+          - { name: kakao, label: "카카오톡 채널 상담 주소", type: string, description: "입력하면 문의 페이지에 카카오톡 상담 버튼이 나옵니다" }
           - { name: formEndpoint, label: "문의 폼 수신 주소", type: string, description: "문의 폼 서비스에서 받은 주소. 비워두면 이메일 안내가 나옵니다" }
           - { name: showPlaceholders, label: "미리보기 표시 켜기 (오픈 전까지)", type: boolean, description: "오픈할 때 끄세요" }
           - { name: heroTitleKo, label: "메인 제목", type: text, description: "**굵게** 표시, 줄바꿈 가능" }
           - { name: heroSubKo, label: "메인 설명", type: text }
           - { name: overviewKo, label: "회사 개요", type: text }
           - { name: founded, label: "설립", type: string }
-          - name: stats
-            label: "메인 숫자 지표"
-            type: object
-            list: { max: 4 }
-            fields:
-              - { name: value, label: "숫자", type: string }
-              - { name: suffix, label: "뒤에 붙일 기호", type: string }
-              - { name: labelKo, label: "설명", type: string }
-              - { name: labelEn, label: "설명 (영문)", type: string }
+          - { name: greetingTitleKo, label: "인사말 제목", type: string, description: "**굵게** 표시 가능" }
+          - { name: greetingKo, label: "대표 인사말", type: text, description: "빈 줄로 문단을 나눕니다" }
 
       - name: services
-        label: "사업영역"
+        label: "컨설팅 서비스"
         type: file
         path: src/data/services.json
         format: json
         list: true
         fields:
           - { name: id, label: "주소용 이름 (영문, 바꾸지 마세요)", type: string, readonly: true }
+          - name: phase
+            label: "단계"
+            type: select
+            options: { values: [Model, Optimize, Accelerate, Specialty] }
           - name: icon
             label: "아이콘"
             type: select
-            options: { values: [rocket, chart, gear, flag, book, layers, users] }
+            options: { values: [rocket, chart, gear, flag, book, layers, users, globe, palette] }
           - { name: titleKo, label: "서비스명", type: string }
           - { name: titleEn, label: "서비스명 (영문)", type: string }
           - { name: summaryKo, label: "요약", type: text }
           - { name: summaryEn, label: "요약 (영문)", type: text }
-          - { name: target, label: "대상", type: string }
-          - { name: items, label: "제공 내용", type: string, list: true }
-          - { name: process, label: "진행 방식", type: string }
-          - { name: proofTitle, label: "증빙 자료 제목", type: string, description: "예: 개인투자조합 결성 실적" }
-          - name: proofImages
-            label: "증빙 이미지"
-            type: image
-            options: { path: public/uploads/docs, multiple: { max: 6 } }
+          - { name: problems, label: "이런 고민에 (고객의 말)", type: string, list: true }
+          - { name: items, label: "수행 내용", type: string, list: true }
+          - { name: outputs, label: "산출물", type: string, list: true }
+
+      - name: approach
+        label: "수행 방식 · 강점"
+        type: file
+        path: src/data/approach.json
+        format: json
+        fields:
+          - name: pains
+            label: "메인 — 이런 고민"
+            type: object
+            list: true
+            fields:
+              - { name: q, label: "고민", type: string }
+              - { name: to, label: "연결할 서비스 (주소용 이름)", type: string }
+          - name: pillars
+            label: "MOA 방법론"
+            type: object
+            list: true
+            fields:
+              - { name: en, label: "영문", type: string }
+              - { name: ko, label: "한 줄", type: string }
+              - { name: body, label: "설명", type: text }
+          - name: why
+            label: "강점"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "제목", type: string }
+              - { name: body, label: "설명", type: text }
+          - name: process
+            label: "진행 절차"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "단계명", type: string }
+              - { name: en, label: "영문", type: string }
+              - { name: body, label: "설명", type: text }
+          - name: engagements
+            label: "계약 형태"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "형태", type: string }
+              - { name: period, label: "기간", type: string }
+              - { name: body, label: "설명", type: text }
+          - name: credentials
+            label: "자격 · 등록"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "자격 · 등록명", type: string }
+              - { name: org, label: "발급기관", type: string }
+              - name: image
+                label: "증서 이미지"
+                type: image
+                options: { path: public/uploads/docs }
+          - name: principles
+            label: "원칙"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "제목", type: string }
+              - { name: body, label: "설명", type: text }
 
       - name: history
         label: "연혁"

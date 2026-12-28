@@ -1,33 +1,33 @@
 {
-  "eyebrow": "Accelerator · Advisory · Seoul",
-  "heroTitle": "Building Korea's next ventures, *together*.",
-  "heroSub": "Solstone Partners is a Seoul-based accelerator and growth advisory firm. We help early-stage companies design their business, get investment-ready and connect with the partners they need to scale.",
-  "whoTitle": "Big ideas need a solid foundation.",
+  "eyebrow": "Management Consulting · Seoul",
+  "heroTitle": "From diagnosis to execution. *Together.*",
+  "heroSub": "MOA Business Lab is a Seoul-based management consulting firm. We diagnose the challenges of small businesses and startups, build strategy for business model, marketing and commercialization, and stay through execution.",
+  "whoTitle": "Three letters. *One* way of working.",
   "whoBody": [
-    "Our name says what we do. *Sol* is the spark of a new idea; *Stone* is the cornerstone it stands on and the stepping stone to what comes next.",
-    "[Second paragraph — who we serve, where we work, what makes the team different.]"
+    "Our name is our method. *Model* the business, *Optimize* how it runs, *Accelerate* what works. MOA is the order we work in.",
+    "Every engagement is led directly by nationally certified management consultants with hands-on experience in product planning at LG Electronics and Coway, and in trade, marketing and finance in the steel industry."
   ],
   "howTitle": "Less guesswork. More forward motion.",
   "how": [
     {
-      "title": "Discover",
+      "title": "Diagnose",
       "line": "First, we listen.",
-      "body": "We diagnose the business, market and team."
+      "body": "Documents, interviews and market research to find the real cause."
     },
     {
       "title": "Design",
-      "line": "Then, we make a plan.",
-      "body": "Business model, go-to-market and investment story."
+      "line": "Then, we decide.",
+      "body": "We compare options and set direction, actions and schedule."
     },
     {
-      "title": "Accelerate",
-      "line": "We work alongside.",
-      "body": "Hands-on mentoring with clear milestones."
+      "title": "Execute",
+      "line": "We stay involved.",
+      "body": "We manage the actions with you and advise along the way."
     },
     {
-      "title": "Connect",
-      "line": "And open doors.",
-      "body": "Investors, partners and public programs."
+      "title": "Review",
+      "line": "And check results.",
+      "body": "We review outcomes and set up the next stage."
     }
   ],
   "contactTitle": "What's your next chapter?",

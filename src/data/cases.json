@@ -1,0 +1,32 @@
+[
+  {
+    "client": "[제조업 A사]",
+    "industry": "[업종]",
+    "service": "경영진단 · 경영전략",
+    "year": "2026",
+    "problem": "[의뢰 당시의 문제 — 예: 3년간 매출 정체]",
+    "approach": "[수행 내용 — 예: 경영진단, 주력 고객 재정의, 실행 과제 5개 도출]",
+    "result": "[결과 — 예: 신규 거래처 0곳 확보, 매출 00% 증가]",
+    "featured": true
+  },
+  {
+    "client": "[소비재 B사]",
+    "industry": "[업종]",
+    "service": "마케팅 · 브랜드 전략",
+    "year": "2026",
+    "problem": "[의뢰 당시의 문제]",
+    "approach": "[수행 내용]",
+    "result": "[결과]",
+    "featured": true
+  },
+  {
+    "client": "[예비창업 C팀]",
+    "industry": "[업종]",
+    "service": "창업 · 사업화 컨설팅",
+    "year": "2026",
+    "problem": "[의뢰 당시의 문제]",
+    "approach": "[수행 내용]",
+    "result": "[결과]",
+    "featured": true
+  }
+]

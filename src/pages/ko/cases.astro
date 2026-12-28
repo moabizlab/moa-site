@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/KoLayout.astro';
+import T from '../../components/T.astro';
+import cases from '../../data/cases.json';
+import track from '../../data/track.json';
+
+const kinds = [...new Set(cases.map((c) => c.service))];
+const sorted = [...track].sort((a, b) => String(b.year).localeCompare(String(a.year)));
+---
+<Layout title="수행실적" active="cases"
+  sub={{ crumb: '수행실적', title: '수행<b>실적</b>', lead: '모아경영연구소가 수행한 컨설팅 사례와 참여한 사업입니다.' }}
+  lnb={[['수행 사례', 'cases'], ['수행실적', 'track-record']]}>
+  <div class="sub-sec" id="cases"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Cases</div><h2 class="h-sec">수행 <b>사례</b></h2>
+      <p class="lead">의뢰 당시의 문제, 수행한 내용, 결과의 순서로 정리했습니다. 기업 정보 보호를 위해 일부 사례는 익명으로 소개합니다.</p></div></div>
+    <div class="filters" data-filter-group=".case-item"><button class="on" data-f="all">전체</button>{kinds.map((s) => <button data-f={s}>{s}</button>)}</div>
+    <div class="grid g3">
+      {cases.map((c) => (
+        <div class="card case case-item" data-c={c.service}>
+          <div class="meta"><span class="pill t">{c.service}</span><span class="pill"><T v={c.industry} /></span><span class="pill">{c.year}</span></div>
+          <h3><T v={c.client} /></h3>
+          <dl><dt>문제</dt><dd><T v={c.problem} /></dd><dt>수행</dt><dd><T v={c.approach} /></dd><dt>결과</dt><dd><T v={c.result} /></dd></dl>
+        </div>
+      ))}
+    </div>
+  </div></div>
+  <div class="sub-sec bg-off" id="track-record"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Track Record</div><h2 class="h-sec"><b>수행실적</b></h2></div></div>
+    <div style="overflow-x:auto"><table class="tbl"><thead><tr><th style="width:90px">연도</th><th>사업 · 프로그램</th><th>주관 · 발주 기관</th><th style="width:220px">역할</th></tr></thead>
+    <tbody>{sorted.map((t) => <tr><td>{t.year}</td><td><T v={t.program} /></td><td><T v={t.org} /></td><td><T v={t.role} /></td></tr>)}</tbody></table></div>
+  </div></div>
+</Layout>

@@ -4,15 +4,11 @@ import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
 import edu from '../../data/education.json';
 import leaders from '../../data/leadership.json';
-import experts from '../../data/experts.json';
 
-const instructors = [
-  ...leaders.filter((p) => p.instructor).map((p) => ({ name: p.name, title: p.titleKo, photo: p.photo, bio: p.bioKo })),
-  ...experts.people.filter((p) => p.instructor).map((p) => ({ name: p.name, title: `${p.sector} · ${p.title}`, photo: p.photo, bio: p.bio })),
-];
+const instructors = leaders.filter((p) => p.instructor).map((p) => ({ name: p.name, title: p.titleKo, photo: p.photo, bio: p.bioKo }));
 ---
-<Layout title="교육" active="education"
-  sub={{ crumb: '교육', title: '<b>교육</b> · 강의', lead: edu.intro }}
+<Layout title="교육 · 강의" active="education"
+  sub={{ crumb: '교육 · 강의', title: '<b>교육</b> · 강의', lead: edu.intro }}
   lnb={[['교육 프로그램', 'courses'], ['강사진', 'instructors'], ['출강 · 특강 문의', 'request']]}>
   <div class="sub-sec" id="courses"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Courses</div><h2 class="h-sec">교육 <b>프로그램</b></h2></div></div>
@@ -33,8 +29,8 @@ const instructors = [
     </div>
   </div></div>
   <div class="sub-sec" id="request"><div class="wrap">
-    <div class="band"><div class="ghost" aria-hidden="true"></div>
-      <div><h2>기관 · 기업 <b>출강과 특강</b>을 진행합니다</h2><p>주제 · 대상 · 일정을 알려주시면 맞는 강사와 커리큘럼을 제안해 드립니다.</p></div>
+    <div class="band navy">
+      <div><h2>기관 · 기업 <b>출강과 특강</b>을 진행합니다</h2><p>주제 · 대상 · 일정을 알려주시면 맞는 커리큘럼을 제안해 드립니다.</p></div>
       <div class="cta"><a href="/ko/contact/?type=edu" class="btn btn-navy">출강 문의</a></div></div>
   </div></div>
 </Layout>

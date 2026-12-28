@@ -1,0 +1,58 @@
+---
+import Layout from '../../layouts/KoLayout.astro';
+import MoaSteps from '../../components/MoaSteps.astro';
+import approach from '../../data/approach.json';
+import T from '../../components/T.astro';
+const pad = (i) => String(i + 1).padStart(2, '0');
+---
+<Layout title="수행 방식" active="approach"
+  sub={{ crumb: '수행 방식', title: '수행 <b>방식</b>', lead: '모아경영연구소가 과제를 어떤 순서와 기준으로 수행하는지 안내합니다.' }}
+  lnb={[['MOA 방법론', 'method'], ['진행 절차', 'process'], ['계약 형태', 'engagements'], ['강점', 'why'], ['원칙', 'principles']]}>
+
+  <div class="sub-sec" id="method"><div class="wrap">
+    <div class="two" style="align-items:center">
+      <div><div class="eyebrow"><span class="dash"></span>Method</div><h2 class="h-sec"><b>MOA</b> 방법론</h2>
+        <p class="lead">방향이 틀리면 열심히 할수록 손해가 커집니다. 그래서 먼저 사업의 구조를 세우고, 다음으로 실행을 다듬고, 마지막에 속도를 붙입니다.</p></div>
+      <MoaSteps />
+    </div>
+    <div class="why" style="margin-top:48px">
+      {approach.pillars.map((p) => <div><div class="w-en">{p.en}</div><div class="w-ko">{p.ko}</div><p>{p.body}</p></div>)}
+    </div>
+  </div></div>
+
+  <div class="sub-sec bg-off" id="process"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Process</div><h2 class="h-sec">진행 <b>절차</b></h2>
+      <p class="lead">모든 과제는 다섯 단계로 진행하며, 단계마다 결과를 공유하고 다음 단계를 함께 정합니다.</p></div></div>
+    <div class="process">
+      {approach.process.map((p, i) => <div class="step"><div class="dot">{pad(i)}</div><div><h4>{p.title}</h4><div class="en">{p.en}</div><p>{p.body}</p></div></div>)}
+    </div>
+  </div></div>
+
+  <div class="sub-sec" id="engagements"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Engagement</div><h2 class="h-sec">계약 <b>형태</b></h2>
+      <p class="lead">과제의 성격과 예산에 맞춰 세 가지 방식 중에서 제안해 드립니다.</p></div></div>
+    <div class="grid g3">
+      {approach.engagements.map((e) => <div class="card"><span class="pill t"><T v={e.period} /></span><h3 style="margin-top:14px">{e.title}</h3><p>{e.body}</p></div>)}
+    </div>
+  </div></div>
+
+  <div class="sub-sec bg-off" id="why"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Why MOA</div><h2 class="h-sec">모아경영연구소의 <b>강점</b></h2></div></div>
+    <div class="grid g2">
+      {approach.why.map((y, i) => <div class="card num-card"><div class="n">{pad(i)}</div><h3>{y.title}</h3><p>{y.body}</p></div>)}
+    </div>
+  </div></div>
+
+  <div class="sub-sec" id="principles"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Principles</div><h2 class="h-sec">지키는 <b>원칙</b></h2></div></div>
+    <div class="grid g3">
+      {approach.principles.map((y) => <div class="card"><h3 style="margin-top:0">{y.title}</h3><p>{y.body}</p></div>)}
+    </div>
+  </div></div>
+
+  <div class="wrap" style="padding:0 28px 96px">
+    <div class="band navy">
+      <div><h2>과제의 범위부터 <b>함께 정리</b>해 드립니다</h2><p>첫 상담에서 상황을 듣고 진행 방식을 제안해 드립니다.</p></div>
+      <div class="cta"><a href="/ko/contact/" class="btn btn-navy">상담 신청</a></div></div>
+  </div>
+</Layout>

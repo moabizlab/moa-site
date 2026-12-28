@@ -1,70 +1,192 @@
 [
   {
-    "id": "accelerating",
-    "icon": "rocket",
-    "titleKo": "액셀러레이팅 · 성장전략 컨설팅",
-    "titleEn": "Acceleration & Growth Strategy",
-    "summaryKo": "초기 창업기업을 발굴·진단하고, 비즈니스모델 설계부터 사업화·브랜드·마케팅 전략까지 밀착 멘토링으로 함께 실행합니다.",
-    "summaryEn": "We find and diagnose early-stage ventures, then work alongside founders from business-model design to go-to-market execution.",
-    "target": "[예비 · 초기 창업기업, 중소기업]",
-    "items": [
-      "[사업 진단 리포트]",
-      "[비즈니스모델 설계 · 재설계]",
-      "[1:1 정기 멘토링 · 실행 과제 관리]"
+    "id": "diagnosis",
+    "phase": "Model",
+    "icon": "chart",
+    "titleKo": "경영진단 · 경영전략",
+    "titleEn": "Business Diagnosis & Strategy",
+    "summaryKo": "사업, 조직, 재무, 마케팅 전반을 진단해 성장을 막는 원인을 찾고, 우선순위가 분명한 전략 과제로 정리합니다.",
+    "summaryEn": "A full review of business, organization, finance and marketing that finds what is holding growth back and turns it into prioritized actions.",
+    "problems": [
+      "매출이 정체됐는데 원인을 정확히 모르겠다",
+      "할 일은 많은데 무엇부터 해야 할지 정리가 안 된다",
+      "3년 뒤를 내다본 중장기 방향이 필요하다"
     ],
-    "process": "[진단 → 과제 설정 → 정기 멘토링 → 성과 점검]",
-    "proofImages": []
+    "items": [
+      "경영 현황 진단 (사업 · 조직 · 재무 · 마케팅)",
+      "시장 · 경쟁 환경 분석",
+      "중장기 전략과 실행 과제 도출"
+    ],
+    "outputs": [
+      "경영진단 보고서",
+      "전략 과제 로드맵"
+    ]
   },
   {
-    "id": "investment",
-    "icon": "chart",
-    "titleKo": "투자유치 지원",
-    "titleEn": "Investment Readiness",
-    "summaryKo": "투자자가 묻는 질문에 답할 수 있도록 사업계획과 IR 자료를 다듬고, 투자자 미팅과 데모데이를 준비합니다.",
-    "summaryEn": "We sharpen business plans and IR decks through an investor's lens and prepare founders for investor meetings and demo days.",
-    "target": "[시드 · 프리A 투자 준비 기업]",
-    "items": [
-      "[IR 덱 · 사업계획서 고도화]",
-      "[모의 IR · 피드백]",
-      "[투자자 네트워크 연결]"
+    "id": "business-model",
+    "phase": "Model",
+    "icon": "layers",
+    "titleKo": "사업모델 · 사업타당성 분석",
+    "titleEn": "Business Model & Feasibility",
+    "summaryKo": "신규 사업과 아이템의 시장성, 수익 구조, 실행 가능성을 검토하고 투자와 의사결정에 쓸 수 있는 근거를 만듭니다.",
+    "summaryEn": "We test the market, revenue model and feasibility of a new business so decisions and investments rest on evidence.",
+    "problems": [
+      "신사업을 검토 중인데 시장성에 확신이 없다",
+      "수익 구조가 약해 팔수록 남는 게 없다",
+      "내부 보고나 외부 제출용 사업계획이 필요하다"
     ],
-    "process": "[절차 · 기간]",
-    "proofTitle": "개인투자조합 결성 실적",
-    "proofImages": [
-      "",
-      ""
+    "items": [
+      "시장 규모 · 고객 · 경쟁 분석",
+      "수익모델과 원가 구조 설계",
+      "사업타당성 검토와 사업계획 수립"
+    ],
+    "outputs": [
+      "사업타당성 분석 보고서",
+      "사업모델 설계서",
+      "사업계획서"
+    ]
+  },
+  {
+    "id": "marketing",
+    "phase": "Optimize",
+    "icon": "users",
+    "titleKo": "마케팅 · 브랜드 전략",
+    "titleEn": "Marketing & Brand Strategy",
+    "summaryKo": "누구에게 무엇으로 기억될지를 먼저 정하고, 한정된 예산으로 실행할 수 있는 마케팅 계획을 세웁니다.",
+    "summaryEn": "We define who you serve and what you stand for, then build a marketing plan that works within a limited budget.",
+    "problems": [
+      "광고비는 쓰는데 효과를 알 수 없다",
+      "경쟁사와 무엇이 다른지 설명하기 어렵다",
+      "판로와 채널을 어떻게 넓혀야 할지 모르겠다"
+    ],
+    "items": [
+      "고객 정의와 포지셔닝",
+      "브랜드 전략 수립",
+      "채널 · 판로 전략과 실행 계획"
+    ],
+    "outputs": [
+      "마케팅 전략 보고서",
+      "브랜드 전략서",
+      "분기별 실행 계획"
     ]
   },
   {
     "id": "product",
+    "phase": "Optimize",
     "icon": "gear",
-    "titleKo": "제품개발 · 기술사업화",
-    "titleEn": "Product & Commercialization",
-    "summaryKo": "대기업 상품기획·제품개발 실무 경험으로 제품 콘셉트, 개발 로드맵, 양산·출시 과정을 자문합니다.",
-    "summaryEn": "Drawing on in-house product planning experience at major manufacturers, we advise on product concept, development roadmap and launch.",
-    "target": "[하드웨어 · 제조 · 딥테크 스타트업]",
-    "items": [
-      "[제품 콘셉트 · 사양 정의]",
-      "[개발 로드맵 · 원가 검토]",
-      "[출시 · 판로 전략]"
+    "titleKo": "상품기획 · 제품개발 자문",
+    "titleEn": "Product Planning",
+    "summaryKo": "대기업 상품기획 · 제품개발 실무 경험으로 제품 콘셉트, 사양과 원가, 출시 일정을 함께 점검합니다.",
+    "summaryEn": "Drawing on product planning experience at major manufacturers, we review concept, specification, cost and launch plan.",
+    "problems": [
+      "신제품 콘셉트가 고객에게 통할지 모르겠다",
+      "사양과 원가, 가격 사이에서 기준이 없다",
+      "개발 일정이 계속 밀리고 출시 계획이 불분명하다"
     ],
-    "process": "[절차 · 기간]",
-    "proofImages": []
+    "items": [
+      "고객 조사와 제품 콘셉트 정의",
+      "사양 · 원가 · 가격 검토",
+      "개발 · 출시 로드맵 수립"
+    ],
+    "outputs": [
+      "상품기획서",
+      "개발 · 출시 로드맵"
+    ]
   },
   {
-    "id": "program-operation",
-    "icon": "flag",
-    "titleKo": "지원사업 운영",
-    "titleEn": "Programs & Education",
-    "summaryKo": "정부·공공·민간 창업지원 프로그램을 기획하고, 운영기관으로서 모집·선발·보육·성과관리를 수행합니다.",
-    "summaryEn": "We design and run startup support programs for public and private partners, and deliver practical education for founders.",
-    "target": "[지원사업 발주 기관 · 지자체 · 대학]",
-    "items": [
-      "[프로그램 기획 · 설계]",
-      "[참여기업 모집 · 선발 · 평가]",
-      "[보육 · 성과관리 · 결과보고]"
+    "id": "startup",
+    "phase": "Accelerate",
+    "icon": "rocket",
+    "titleKo": "창업 · 사업화 컨설팅",
+    "titleEn": "Startup & Commercialization",
+    "summaryKo": "사업계획서와 발표 자료를 평가자의 기준으로 다듬고, 정부지원사업 준비와 사업화 과정을 정기 멘토링으로 돕습니다.",
+    "summaryEn": "We refine business plans and pitch materials against evaluators' criteria and mentor founders through public programs and commercialization.",
+    "problems": [
+      "정부지원사업에 지원하고 싶은데 사업계획서가 막막하다",
+      "아이디어는 있는데 사업으로 만드는 순서를 모르겠다",
+      "투자자와 심사위원 앞에서 무엇을 말해야 할지 모르겠다"
     ],
-    "process": "[협업 방식]",
-    "proofImages": []
+    "items": [
+      "사업계획서(PSST) · 발표 자료 고도화",
+      "정부지원사업 준비 멘토링",
+      "창업 초기 사업화 정기 멘토링"
+    ],
+    "outputs": [
+      "사업계획서 검토 의견서",
+      "발표 자료 피드백",
+      "멘토링 기록"
+    ]
+  },
+  {
+    "id": "export",
+    "phase": "Accelerate",
+    "icon": "globe",
+    "titleKo": "수출 · 해외진출 컨설팅",
+    "titleEn": "Export & Overseas Expansion",
+    "summaryKo": "어느 나라, 어떤 고객에게, 어떤 경로로 팔지를 정하고 수출을 처음 준비하는 기업이 단계별로 실행할 수 있는 계획을 세웁니다.",
+    "summaryEn": "We help first-time exporters choose target markets, customers and channels, and build a step-by-step entry plan.",
+    "problems": [
+      "내수는 자리 잡았는데 해외는 어디서부터 시작할지 모르겠다",
+      "목표 국가와 바이어를 어떻게 정해야 할지 모르겠다",
+      "수출 지원사업을 활용하고 싶은데 준비가 안 되어 있다"
+    ],
+    "items": [
+      "목표 시장 조사와 진출 국가 선정",
+      "해외 마케팅 · 판로 전략 수립",
+      "수출 지원사업 활용 계획과 준비"
+    ],
+    "outputs": [
+      "해외시장 조사 보고서",
+      "해외진출 전략서",
+      "수출 실행 계획"
+    ]
+  },
+  {
+    "id": "institution",
+    "phase": "Accelerate",
+    "icon": "flag",
+    "titleKo": "기관 협력 · 평가 · 교육",
+    "titleEn": "Programs, Evaluation & Training",
+    "summaryKo": "기관 · 지자체 · 대학의 기업지원 프로그램을 기획하고 운영하며, 평가위원 · 멘토 · 강사로 참여합니다.",
+    "summaryEn": "We design and run business support programs for public bodies and universities, and take part as evaluators, mentors and lecturers.",
+    "problems": [
+      "지원사업을 맡아 운영할 전문기관이 필요하다",
+      "평가 · 심사 · 멘토링에 참여할 전문가를 찾고 있다",
+      "임직원과 창업자를 위한 실무 교육이 필요하다"
+    ],
+    "items": [
+      "지원 프로그램 기획 · 운영",
+      "평가 · 심사 · 전문 멘토링",
+      "기업 · 기관 출강과 특강"
+    ],
+    "outputs": [
+      "운영 계획서",
+      "평가 의견서",
+      "결과 보고서"
+    ]
+  },
+  {
+    "id": "culture-arts",
+    "phase": "Specialty",
+    "icon": "palette",
+    "titleKo": "문화예술 분야 컨설팅",
+    "titleEn": "Culture & Arts",
+    "summaryKo": "미술관 · 갤러리 · 문화예술 기업과 단체의 사업모델, 지원사업 기획, 브랜드와 관객 개발 전략을 함께 만듭니다.",
+    "summaryEn": "We work with museums, galleries and cultural organizations on business models, grant-funded programs, brand and audience development.",
+    "problems": [
+      "좋은 콘텐츠는 있는데 지속 가능한 수익 구조가 없다",
+      "문화예술 지원사업을 기획하고 싶은데 사업계획이 막막하다",
+      "관객과 고객을 넓힐 브랜드 · 마케팅 전략이 필요하다"
+    ],
+    "items": [
+      "문화예술 사업모델과 수익 구조 설계",
+      "지원사업 · 공모사업 기획과 사업계획 수립",
+      "브랜드 · 관객 개발 전략"
+    ],
+    "outputs": [
+      "사업모델 설계서",
+      "사업계획서",
+      "브랜드 · 마케팅 전략서"
+    ]
   }
 ]

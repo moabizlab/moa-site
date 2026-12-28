@@ -29,8 +29,8 @@ jobs:
         if: github.event_name != 'push'
         run: |
           if [ -n "$(git status --porcelain src/data/announcements.json)" ]; then
-            git config user.name "solstone-bot"
-            git config user.email "bot@solstonepartners.com"
+            git config user.name "moa-bot"
+            git config user.email "bot@moabizlab.com"
             git add src/data/announcements.json
             git commit -m "지원사업 공고 자동 갱신"
             git push
