@@ -15,7 +15,7 @@ const menu = [
   { key: 'services', ko: '컨설팅 서비스', en: 'Services', href: '/ko/services/', subs: services.map((s) => [s.titleKo, s.id]) },
   { key: 'approach', ko: '수행 방식', en: 'Approach', href: '/ko/approach/', subs: [['MOA 방법론', 'method'], ['진행 절차', 'process'], ['계약 형태', 'engagements'], ['강점', 'why'], ['원칙', 'principles']] },
   { key: 'cases', ko: '수행실적', en: 'Track Record', href: '/ko/cases/', subs: [['수행 사례', 'cases'], ['수행실적', 'track-record']] },
-  { key: 'education', ko: '교육 · 강의', en: 'Training', href: '/ko/education/', subs: [['교육 프로그램', 'courses'], ['강사진', 'instructors'], ['출강 · 특강 문의', 'request']] },
+  { key: 'education', ko: '교육 · 강의', en: 'Training', href: '/ko/education/', subs: [['교육 프로그램', 'courses'], ['출강 · 특강 문의', 'request']] },
   { key: 'news', ko: newsKo, en: faqOnly ? 'FAQ' : 'Insights', href: '/ko/news/', subs: faqOnly ? [] : [...(posts.length ? [['인사이트 · 소식', 'stories']] : []), ...(site.showAnnouncements ? [['지원사업 공고', 'announcements']] : []), ['자주 묻는 질문', 'faq']] },
 ].filter((m) => m.key !== 'cases' || site.showCases);
 const pageTitle = title ? `${title} | 모아경영연구소` : '모아경영연구소 MOA Business Lab';
