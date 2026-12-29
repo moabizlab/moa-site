@@ -391,3 +391,6 @@ table.tbl{width:100%;border-collapse:collapse;font-size:15px}
 .partner-strip h3{font-size:24px;margin-top:10px}
 @media (max-width:900px){.partners{grid-template-columns:repeat(2,1fr)}.partner-strip{grid-template-columns:1fr;gap:24px}}
 @media (max-width:480px){.partners{grid-template-columns:1fr}}
+.partner .logo{height:72px;display:flex;align-items:center}
+.partner .logo img{max-height:72px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.partner .nm{font-size:13.5px;color:var(--slate)}

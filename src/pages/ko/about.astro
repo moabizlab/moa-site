@@ -50,7 +50,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
   <div class="sub-sec bg-off" id="partners"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Partners</div><h2 class="h-sec">협업 <b>기관</b></h2>
       <p class="lead">모아경영연구소와 함께 일하는 기관입니다.</p></div></div>
-    <div class="partners">{partners.map((p) => <div class="partner"><small>{p.field}</small><b>{p.name}</b></div>)}</div>
+    <div class="partners">{partners.map((p) => <div class="partner"><small>{p.field}</small>{p.logo ? <><div class="logo"><img src={p.logo} alt={p.name} /></div><span class="nm">{p.name}</span></> : <><div class="logo"><b>{p.name}</b></div></>}</div>)}</div>
   </div></div>
 
   <div class="sub-sec" id="history"><div class="wrap">

@@ -3,24 +3,28 @@
     "name": "서울피엠티㈜",
     "nameEn": "Seoul PMT",
     "field": "수출 · 해외진출",
-    "fieldEn": "Export & overseas business"
+    "fieldEn": "Export & overseas business",
+    "logo": "/uploads/partners/seoul-pmt.png"
   },
   {
     "name": "정선 507미술관",
     "nameEn": "Jeongseon 507 Museum",
     "field": "문화예술",
-    "fieldEn": "Culture & arts"
+    "fieldEn": "Culture & arts",
+    "logo": "/uploads/partners/museum507.png"
   },
   {
     "name": "사단법인 행복한미술",
     "nameEn": "Happy Art Association",
     "field": "문화예술",
-    "fieldEn": "Culture & arts"
+    "fieldEn": "Culture & arts",
+    "logo": ""
   },
   {
     "name": "아트507",
     "nameEn": "Art507",
     "field": "문화예술",
-    "fieldEn": "Culture & arts"
+    "fieldEn": "Culture & arts",
+    "logo": ""
   }
 ]
