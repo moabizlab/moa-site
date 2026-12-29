@@ -265,7 +265,7 @@ content:
               - { name: title, label: "강의명", type: string }
               - { name: audience, label: "대상", type: string }
               - { name: duration, label: "시간", type: string }
-              - { name: instructor, label: "강사", type: string }
+              - { name: topics, label: "다루는 내용", type: string, list: true }
               - { name: desc, label: "소개", type: text }
 
       - name: faq

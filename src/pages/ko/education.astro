@@ -19,7 +19,8 @@ const instructors = leaders.filter((p) => p.instructor).map((p) => ({ name: p.na
     <div class="grid g3">
       {courses.map((c) => (
         <div class="card"><Icon name="book" /><h3><T v={c.title} /></h3><p><T v={c.desc} /></p>
-          <dl class="dl" style="grid-template-columns:56px 1fr;gap:6px 12px;font-size:14px;margin-top:18px">{!isPh(c.audience) && <><dt>대상</dt><dd><T v={c.audience} /></dd></>}{!isPh(c.duration) && <><dt>시간</dt><dd><T v={c.duration} /></dd></>}<dt>강사</dt><dd><T v={c.instructor} /></dd></dl></div>
+          {c.topics?.length > 0 && <ul class="topics">{c.topics.map((t) => <li>{t}</li>)}</ul>}
+          <dl class="dl" style="grid-template-columns:56px 1fr;gap:6px 12px;font-size:14px;margin-top:18px">{!isPh(c.audience) && <><dt>대상</dt><dd><T v={c.audience} /></dd></>}{!isPh(c.duration) && <><dt>시간</dt><dd><T v={c.duration} /></dd></>}</dl></div>
       ))}
     </div>
   </div></div>
