@@ -40,6 +40,16 @@ content:
           - { name: summary, label: "한 줄 요약", type: text }
           - { name: body, label: "본문", type: rich-text }
 
+      - name: partners
+        label: "협업 기관"
+        type: file
+        path: src/data/partners.json
+        list: true
+        fields:
+          - { name: name, label: "기관명", type: string }
+          - { name: nameEn, label: "영문 기관명", type: string }
+          - { name: field, label: "분야", type: string }
+          - { name: fieldEn, label: "영문 분야", type: string }
       - name: cases
         label: "수행 사례"
         type: file

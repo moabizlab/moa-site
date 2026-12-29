@@ -7,6 +7,7 @@ import site from '../../data/site.json';
 import services from '../../data/services.json';
 import approach from '../../data/approach.json';
 import leaders from '../../data/leadership.json';
+import partners from '../../data/partners.json';
 import cases from '../../data/cases.json';
 import { rich } from '../../lib/fmt.js';
 import { posts } from '../../lib/posts.js';
@@ -128,6 +129,13 @@ const pad = (i) => String(i + 1).padStart(2, '0');
           <li><a class="t" href={`/ko/news/${p.slug}/`}><span class="pill" style="margin-right:10px">{p.category}</span><T v={p.title} /></a><time>{fmtDate(p.date)}</time></li>
         ))}</ul></div>
       )}
+    </div>
+  </section>
+
+  <section class="bg-off" style="padding:64px 0">
+    <div class="wrap partner-strip reveal">
+      <div><div class="eyebrow"><span class="dash"></span>Partners</div><h3>협업 기관</h3></div>
+      <div class="partners">{partners.map((p) => <div class="partner"><small>{p.field}</small><b>{p.name}</b></div>)}</div>
     </div>
   </section>
 
