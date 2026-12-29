@@ -5,6 +5,7 @@ import site from '../../data/site.json';
 import leaders from '../../data/leadership.json';
 import partners from '../../data/partners.json';
 import history from '../../data/history.json';
+import books from '../../data/books.json';
 import approach from '../../data/approach.json';
 import services from '../../data/services.json';
 import { rich } from '../../lib/fmt.js';
@@ -14,7 +15,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
 ---
 <Layout title="회사소개" active="about"
   sub={{ crumb: '회사소개', title: '회사<b>소개</b>', lead: '진단에서 실행까지 함께하는 경영컨설팅 회사, 모아경영연구소를 소개합니다.' }}
-  lnb={[['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['협업 기관', 'partners'], ...(site.showHistory ? [['연혁', 'history']] : []), ...(site.addressKo ? [['오시는 길', 'location']] : [])]}>
+  lnb={[['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['협업 기관', 'partners'], ['저서 및 활동', 'books'], ...(site.showHistory ? [['연혁', 'history']] : []), ...(site.addressKo ? [['오시는 길', 'location']] : [])]}>
 
   <div class="sub-sec" id="greeting"><div class="wrap greet-grid">
     <div><div class="eyebrow"><span class="dash"></span>Message</div><h2 class="h-sec" set:html={rich(site.greetingTitleKo)} /></div>
@@ -51,6 +52,14 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Partners</div><h2 class="h-sec">협업 <b>기관</b></h2>
       <p class="lead">모아경영연구소와 함께 일하는 기관입니다.</p></div></div>
     <div class="partners">{partners.map((p) => { const Tag = p.url ? 'a' : 'div'; const attrs = p.url ? { href: p.url, target: '_blank', rel: 'noopener', title: `${p.name} 홈페이지 열기` } : {}; return <Tag class="partner" {...attrs}><small>{p.field}</small>{p.logo ? <><div class="logo"><img src={p.logo} alt={p.name} /></div><span class="nm">{p.name}</span></> : <><div class="logo"><b>{p.name}</b></div></>}</Tag>; })}</div>
+  </div></div>
+
+  <div class="sub-sec" id="books"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Books</div><h2 class="h-sec">저서 및 <b>활동</b></h2>
+      <p class="lead">스타트업 마케팅 실행서 Zero to Customer 시리즈 4권. 권혁 · 안병훈 공저, Amazon Kindle · 페이퍼백.</p></div></div>
+    <div class="books">{books.map((b) => { const Tag = b.url ? 'a' : 'div'; const attrs = b.url ? { href: b.url, target: '_blank', rel: 'noopener' } : {}; return <Tag class="book" {...attrs}>
+      {b.cover ? <img class="cover" src={b.cover} alt={b.title} /> : <div class="cover txt"><small>ZERO TO CUSTOMER</small><b>{b.title}</b><span>{b.no}</span></div>}
+      <div class="meta"><small>{b.no} · {b.tag}</small><h3>{b.title}</h3><p>{b.subtitle}</p>{b.url && <span class="go">Amazon에서 보기</span>}</div></Tag>; })}</div>
   </div></div>
 
   {site.showHistory && <div class="sub-sec" id="history"><div class="wrap">

@@ -228,6 +228,18 @@ content:
               - { name: title, label: "제목", type: string }
               - { name: body, label: "설명", type: text }
 
+      - name: books
+        label: "저서"
+        type: file
+        path: src/data/books.json
+        list: true
+        fields:
+          - { name: no, label: "권 표시 (예: Book 1)", type: string }
+          - { name: tag, label: "주제", type: string }
+          - { name: title, label: "제목", type: string }
+          - { name: subtitle, label: "부제", type: string }
+          - { name: cover, label: "표지 이미지", type: image }
+          - { name: url, label: "아마존 주소", type: string }
       - name: history
         label: "연혁"
         type: file
