@@ -50,6 +50,7 @@ content:
           - { name: nameEn, label: "영문 기관명", type: string }
           - { name: field, label: "분야", type: string }
           - { name: fieldEn, label: "영문 분야", type: string }
+          - { name: url, label: "홈페이지 주소 (있으면 클릭 시 연결)", type: string }
           - { name: logo, label: "로고", type: image, options: { path: public/uploads/partners } }
       - name: cases
         label: "수행 사례"

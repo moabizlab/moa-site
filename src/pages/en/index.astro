@@ -63,7 +63,7 @@ const pad = (i) => String(i + 1).padStart(2, '0');
     <div class="team">{leaders.map((p) => (
       <div class="reveal"><div class="ph-img">{p.photo ? <img src={p.photo} alt={p.nameEn || p.name} /> : <span class="ini">{(p.nameEn || p.name).slice(0, 1)}</span>}</div><h3><T v={p.nameEn || p.name} /></h3><small><T v={p.titleEn} /></small></div>
     ))}</div>
-    <div class="partners reveal"><small>PARTNERS</small><ul>{partners.map((p) => <li><b>{p.nameEn}</b><span>{p.fieldEn}</span></li>)}</ul></div>
+    <div class="partners reveal"><small>PARTNERS</small><ul>{partners.map((p) => <li>{p.url ? <a href={p.url} target="_blank" rel="noopener"><b>{p.nameEn}</b></a> : <b>{p.nameEn}</b>}<span>{p.fieldEn}</span></li>)}</ul></div>
   </div></section>
 
   <section id="contact" class="contact"><div class="wrap">

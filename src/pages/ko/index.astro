@@ -135,7 +135,7 @@ const pad = (i) => String(i + 1).padStart(2, '0');
   <section class="bg-off" style="padding:64px 0">
     <div class="wrap partner-strip reveal">
       <div><div class="eyebrow"><span class="dash"></span>Partners</div><h3>협업 기관</h3></div>
-      <div class="partners">{partners.map((p) => <div class="partner"><small>{p.field}</small>{p.logo ? <><div class="logo"><img src={p.logo} alt={p.name} /></div><span class="nm">{p.name}</span></> : <><div class="logo"><b>{p.name}</b></div></>}</div>)}</div>
+      <div class="partners">{partners.map((p) => { const Tag = p.url ? 'a' : 'div'; const attrs = p.url ? { href: p.url, target: '_blank', rel: 'noopener', title: `${p.name} 홈페이지 열기` } : {}; return <Tag class="partner" {...attrs}><small>{p.field}</small>{p.logo ? <><div class="logo"><img src={p.logo} alt={p.name} /></div><span class="nm">{p.name}</span></> : <><div class="logo"><b>{p.name}</b></div></>}</Tag>; })}</div>
     </div>
   </section>
 

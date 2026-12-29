@@ -4,34 +4,39 @@
     "nameEn": "KMTCA Jungbu Chapter",
     "field": "경영 · 기술 컨설팅",
     "fieldEn": "Management & technology consulting",
-    "logo": "/uploads/partners/kmtca.gif"
+    "logo": "/uploads/partners/kmtca.gif",
+    "url": "https://www.kmtca.or.kr/"
   },
   {
     "name": "서울피엠티㈜",
     "nameEn": "Seoul PMT",
     "field": "수출 · 해외진출",
     "fieldEn": "Export & overseas business",
-    "logo": "/uploads/partners/seoul-pmt.png"
+    "logo": "/uploads/partners/seoul-pmt.png",
+    "url": "https://www.seoulpmt.com/"
   },
   {
     "name": "정선 507미술관",
     "nameEn": "Jeongseon 507 Museum",
     "field": "문화예술",
     "fieldEn": "Culture & arts",
-    "logo": "/uploads/partners/museum507-mark.png"
+    "logo": "/uploads/partners/museum507-mark.png",
+    "url": "https://www.museum507.org/"
   },
   {
     "name": "사단법인 행복한미술",
     "nameEn": "Happy Art Association",
     "field": "문화예술",
     "fieldEn": "Culture & arts",
-    "logo": ""
+    "logo": "",
+    "url": ""
   },
   {
     "name": "아트507",
     "nameEn": "Art507",
     "field": "문화예술",
     "fieldEn": "Culture & arts",
-    "logo": "/uploads/partners/art507.png"
+    "logo": "/uploads/partners/art507.png",
+    "url": ""
   }
 ]

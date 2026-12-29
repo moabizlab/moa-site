@@ -398,3 +398,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:15px}
 .topics li{position:relative;padding-left:14px;margin:5px 0}
 .topics li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:#E05A36}
 .ini{font-size:34px;font-weight:700;color:#9aa5b8}
+.partner{align-items:center;text-align:center;justify-content:flex-start;color:inherit;text-decoration:none}
+.partner .logo{justify-content:center;width:100%}
+a.partner{transition:border-color .2s,box-shadow .2s,transform .2s}
+a.partner:hover{border-color:#1A2B4C;box-shadow:0 8px 24px rgba(26,43,76,.08);transform:translateY(-2px)}
