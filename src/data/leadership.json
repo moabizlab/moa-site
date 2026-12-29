@@ -8,7 +8,8 @@
     "photo": "/uploads/people/kwon-hyuk.jpg",
     "bioKo": "경영지도사 · 창업보육매니저 · 산업안전기사\n한국경영기술지도사회 중부지회 이사\nLG전자 H&A사업부 제품개발 · 상품기획 (2014~2021)\n코웨이 가전 상품기획 (2021~2025)\n중소벤처기업부 비즈니스지원단 현장클리닉 위원\n경기대진테크노파크 경영기술전문위원 · 서울 RISE센터 전문가 위원\n연세대학교 미래창업지원단 전문 멘토 · 모두의 창업 책임멘토\n정선 507미술관 정부지원사업 협업 · 경영 컨설팅\n저서 Zero to Customer 시리즈 4권 (공저, Amazon)\n인하대학교 기계공학과",
     "bioEn": "",
-    "instructor": true
+    "instructor": true,
+    "email": "hyuk.kwon@moabizlab.com"
   },
   {
     "name": "안병훈",
@@ -19,7 +20,8 @@
     "photo": "/uploads/people/ahn-byeonghoon.jpg",
     "bioKo": "경영학 박사 (한양대학교, 생산서비스경영)\n경영지도사 · CMC(국제공인 경영컨설턴트) · PMP · SHRM-SCP\n前 동국제강 (철강 산업 22년: 품질, 영업 · 수요개발, 국제통상, 마케팅)\n前 동국인터내셔널(미국법인) CFO (2022~2025)\n미국 232조, 반덤핑 · 상계관세 등 통상 대응 실무\nISO 9001 · 14001 · 45001 인증심사원 · KS 인증심사원\n중소기업기술정보진흥원 · 경기도경제과학진흥원 평가위원, 창업진흥원 전담멘토\nOikos University · CU University 강의\n저서 Zero to Customer 시리즈 4권 (공저, Amazon)\n성균관대학교 경영전문대학원 석사 (마케팅)",
     "bioEn": "",
-    "instructor": true
+    "instructor": true,
+    "email": "ethan.ahn@moabizlab.com"
   },
   {
     "name": "김진철",
@@ -30,6 +32,7 @@
     "photo": "/uploads/people/kim-jincheol.jpg",
     "bioKo": "중동 · 동남아 · 남아시아 발전 · 에너지 · 철강 · 플랜트 프로젝트 개발 (Project Developer)\n서울피엠티㈜ 총괄 (2006~현재) · (유)다이아몬드브릿지 본부장 (2017~현재)\n중소벤처기업부 지능형 기계부품 수출컨소시엄 전문위원 · 바이어 매칭 수행 (2017~2025)\n해외진출 컨설팅: 해외 판로개척, 벤더 등록, 시장조사, 바이어 매칭\nPOSCO 미니밀 사우디아라비아 프로젝트 9,600만 달러 규모 수출 계약 성사\n카타르 · 파키스탄 · 이란 플랜트, 항만, 발전 설비 프로젝트 개발 및 수행\n사우디아라비아 현지 법인 설립 자문 · 영업 조직 구축 (2015~2016)\nUAE 전력청(DEWA, ADWEA) 대상 한국 사절단 기획 · 한국남부발전 실크로드 프로그램 (2022~2025)\n농어업협력재단 상생서포터즈 청년 · 창업 프로그램 전문위원 (2016)\n前 동국제강 기획실 · SKF코리아 기술지원 · 삼성중공업 사업관리",
     "bioEn": "",
-    "instructor": false
+    "instructor": false,
+    "email": ""
   }
 ]

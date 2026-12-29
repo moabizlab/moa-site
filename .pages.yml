@@ -91,6 +91,7 @@ content:
           - { name: titleKo, label: "직책", type: string }
           - { name: titleEn, label: "직책 (영문)", type: string }
           - { name: roleKo, label: "담당 분야", type: string }
+          - { name: email, label: "메일 주소", type: string, description: "입력하면 회사소개의 약력 아래에 나옵니다" }
           - name: photo
             label: "사진"
             type: image

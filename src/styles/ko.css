@@ -373,3 +373,5 @@ table.tbl{width:100%;border-collapse:collapse;font-size:15px}
 @media (max-width:560px){.pains{grid-template-columns:1fr}.pain{min-height:0}}
 .g4 .card .phase{position:static;display:block;margin-bottom:14px}
 .g4 .card h3{font-size:18px;margin-top:16px}
+.person .mail{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--navy,#1A2B4C);border-bottom:1px solid currentColor;padding-bottom:1px}
+.person .mail:hover{color:#E05A36}
