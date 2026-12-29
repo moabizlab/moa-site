@@ -4,17 +4,23 @@ import T from '../../../components/T.astro';
 import ann from '../../../data/announcements.json';
 import faq from '../../../data/faq.json';
 import { dday } from '../../../lib/fmt.js';
+import site from '../../../data/site.json';
+import { posts } from '../../../lib/posts.js';
 
-const posts = Object.values(import.meta.glob('../../../content/news/*.md', { eager: true }))
-  .map((p) => ({ ...p.frontmatter, slug: p.file.split('/').pop().replace(/\.md$/, '') }))
-  .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+const hasPosts = posts.length > 0;
+const showAnn = site.showAnnouncements;
+const faqOnly = !hasPosts && !showAnn;
+
 const cats = [...new Set(posts.map((p) => p.category))];
 const items = [...ann.items].sort((a, b) => String(a.end).localeCompare(String(b.end)));
 const fmtDate = (d) => String(d).slice(0, 10).replaceAll('-', '.');
 ---
-<Layout title="인사이트" active="news"
-  sub={{ crumb: '인사이트', title: '<b>인사이트</b>', lead: '컨설팅 현장에서 얻은 생각과 활동 소식, 그리고 기업에 도움이 되는 지원사업 공고를 전합니다.' }}
-  lnb={[['인사이트 · 소식', 'stories'], ['지원사업 공고', 'announcements'], ['자주 묻는 질문', 'faq']]}>
+<Layout title={faqOnly ? '자주 묻는 질문' : '인사이트'} active="news"
+  sub={faqOnly
+    ? { crumb: '자주 묻는 질문', title: '자주 묻는 <b>질문</b>', lead: '상담과 진행 방식에 대해 자주 받는 질문을 모았습니다.' }
+    : { crumb: '인사이트', title: '<b>인사이트</b>', lead: showAnn ? '컨설팅 현장에서 얻은 생각과 활동 소식, 그리고 기업에 도움이 되는 지원사업 공고를 전합니다.' : '컨설팅 현장에서 얻은 생각과 활동 소식을 전합니다.' }}
+  lnb={faqOnly ? [] : [...(hasPosts ? [['인사이트 · 소식', 'stories']] : []), ...(showAnn ? [['지원사업 공고', 'announcements']] : []), ['자주 묻는 질문', 'faq']]}>
+  {hasPosts && (
   <div class="sub-sec" id="stories"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Insights</div><h2 class="h-sec">인사이트 · <b>소식</b></h2></div></div>
     <div class="filters" data-filter-group=".post-item"><button class="on" data-f="all">전체</button>{cats.map((c) => <button data-f={c}>{c}</button>)}</div>
@@ -25,7 +31,9 @@ const fmtDate = (d) => String(d).slice(0, 10).replaceAll('-', '.');
       ))}
     </div>
   </div></div>
+  )}
 
+  {showAnn && (
   <div class="sub-sec bg-off" id="announcements"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Announcements</div><h2 class="h-sec">모집 중인 <b>지원사업 공고</b></h2>
       <p class="lead">K-Startup에 올라온 창업지원사업 공고를 매일 자동으로 모아 보여드립니다. 지원 준비가 필요하면 사업계획서 컨설팅으로 도와드립니다.</p></div>
@@ -41,9 +49,10 @@ const fmtDate = (d) => String(d).slice(0, 10).replaceAll('-', '.');
     </ul></div>
     <p style="font-size:13px;color:#8C97A8;margin-top:14px">출처: K-Startup 창업지원포털(창업진흥원) {ann.updatedAt && `· ${ann.updatedAt} 갱신`}</p>
   </div></div>
+  )}
 
   <div class="sub-sec" id="faq"><div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>FAQ</div><h2 class="h-sec">자주 묻는 <b>질문</b></h2></div></div>
+    {!faqOnly && <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>FAQ</div><h2 class="h-sec">자주 묻는 <b>질문</b></h2></div></div>}
     <div class="faq">{faq.map((f, i) => <details open={i === 0}><summary>{f.q}</summary><div class="a"><T v={f.a} /></div></details>)}</div>
   </div></div>
 </Layout>

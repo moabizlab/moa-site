@@ -4,7 +4,7 @@ import T from '../../../components/T.astro';
 
 export async function getStaticPaths() {
   const mods = import.meta.glob('../../../content/news/*.md', { eager: true });
-  return Object.values(mods).map((p) => ({
+  return Object.values(mods).filter((p) => !p.frontmatter.draft).map((p) => ({
     params: { slug: p.file.split('/').pop().replace(/\.md$/, '') },
     props: { post: p },
   }));

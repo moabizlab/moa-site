@@ -130,6 +130,9 @@ content:
           - { name: formEndpoint, label: "문의 폼 수신 주소", type: string, description: "문의 폼 서비스에서 받은 주소. 비워두면 이메일 안내가 나옵니다" }
           - { name: showPlaceholders, label: "미리보기 표시 켜기 (오픈 전까지)", type: boolean, description: "오픈할 때 끄세요" }
           - { name: showCases, label: "수행 사례 · 수행실적 보이기", type: boolean, description: "끄면 메뉴, 첫 페이지, 수행실적 페이지가 모두 숨겨집니다. 내용은 그대로 보관됩니다" }
+          - { name: showAnnouncements, label: "지원사업 공고 보이기", type: boolean, description: "끄면 인사이트 페이지의 지원사업 공고 영역이 숨겨집니다" }
+          - { name: showContactForm, label: "문의 양식 보이기", type: boolean, description: "끄면 문의 페이지에 이메일 안내만 나옵니다. 켜려면 문의 폼 수신 주소가 필요합니다" }
+          - { name: privacyDate, label: "개인정보처리방침 시행일", type: string }
           - { name: heroTitleKo, label: "메인 제목", type: text, description: "**굵게** 표시, 줄바꿈 가능" }
           - { name: heroSubKo, label: "메인 설명", type: text }
           - { name: overviewKo, label: "회사 개요", type: text }

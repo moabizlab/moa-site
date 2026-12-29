@@ -27,14 +27,16 @@
       "audience": "[제조 · 소비재 기업]",
       "duration": "[90분]",
       "instructor": "권혁",
-      "desc": "[강의 소개 2줄]"
+      "desc": "[강의 소개 2줄]",
+      "hidden": true
     },
     {
       "title": "케이스 스터디로 배우는 데이터 분석",
       "audience": "[기업 · 기관]",
       "duration": "[90분]",
       "instructor": "안병훈",
-      "desc": "[강의 소개 2줄]"
+      "desc": "[강의 소개 2줄]",
+      "hidden": true
     }
   ]
 }

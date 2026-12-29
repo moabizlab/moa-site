@@ -68,12 +68,16 @@ const pad = (i) => String(i + 1).padStart(2, '0');
     <div class="num" style="color:#8A92A3"><b>05</b> / Contact</div>
     <h2 class="big" set:html={rich(en.contactTitle).replace('next', '<em>next</em>')} />
     <div class="cols">
+      {site.showContactForm ? (
       <form class="f" id="ef">
         <input name="name" placeholder="Name *" required><input name="company" placeholder="Company">
         <input name="email" type="email" placeholder="Email *" required><input name="country" placeholder="Country">
         <textarea class="full" name="message" placeholder="How can we help? *" required></textarea>
         <button type="submit">Send message →</button><div class="notice" id="enotice"></div>
       </form>
+      ) : (
+      <div class="mailto"><p>Email us with your company, what you do, and the challenge you are facing.</p><a href={`mailto:${site.email}?subject=${encodeURIComponent('Inquiry: ')}`}>Email us →</a></div>
+      )}
       <div class="cinfo"><p set:html={rich(en.contactBody).replace(/\[(.+?)\]/g, '<span class="ph">[$1]</span>')} />
         <div><small>EMAIL</small><T v={site.email} /></div>
         {site.phoneEn && <div><small>PHONE</small><T v={site.phoneEn} /></div>}
@@ -88,7 +92,7 @@ const pad = (i) => String(i + 1).padStart(2, '0');
   var r=document.getElementById('reviewToggle');if(r)r.addEventListener('click',function(){document.body.classList.toggle('review');});
   var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12}):null;
   document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in');});
-  document.getElementById('ef').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('enotice');n.style.display='block';
+  var ef=document.getElementById('ef');if(ef)ef.addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('enotice');n.style.display='block';
     if(!endpoint){n.textContent='Our contact form is being set up — please email us directly.';return;}
     fetch(endpoint,{method:'POST',headers:{Accept:'application/json'},body:new FormData(this)}).then(function(r){n.textContent=r.ok?'Thank you — we will be in touch shortly.':'Something went wrong. Please email us directly.';}).catch(function(){n.textContent='Something went wrong. Please email us directly.';});});
 </script>

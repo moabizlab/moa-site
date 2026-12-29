@@ -1,18 +1,22 @@
 ---
 import '../styles/ko.css';
 import site from '../data/site.json';
+import { posts } from '../lib/posts.js';
 import T from '../components/T.astro';
 import services from '../data/services.json';
 
 const { title, active = '', sub = null, lnb = [], description } = Astro.props;
 // sub = { crumb, title(html), lead }
+// 인사이트 글도 지원사업 공고도 없으면 메뉴 이름을 '자주 묻는 질문'으로 바꿉니다.
+const faqOnly = posts.length === 0 && !site.showAnnouncements;
+const newsKo = faqOnly ? '자주 묻는 질문' : '인사이트';
 const menu = [
   { key: 'about', ko: '회사소개', en: 'About', href: '/ko/about/', subs: [['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['연혁', 'history'], ...(site.addressKo ? [['오시는 길', 'location']] : [])] },
   { key: 'services', ko: '컨설팅 서비스', en: 'Services', href: '/ko/services/', subs: services.map((s) => [s.titleKo, s.id]) },
   { key: 'approach', ko: '수행 방식', en: 'Approach', href: '/ko/approach/', subs: [['MOA 방법론', 'method'], ['진행 절차', 'process'], ['계약 형태', 'engagements'], ['강점', 'why'], ['원칙', 'principles']] },
   { key: 'cases', ko: '수행실적', en: 'Track Record', href: '/ko/cases/', subs: [['수행 사례', 'cases'], ['수행실적', 'track-record']] },
   { key: 'education', ko: '교육 · 강의', en: 'Training', href: '/ko/education/', subs: [['교육 프로그램', 'courses'], ['강사진', 'instructors'], ['출강 · 특강 문의', 'request']] },
-  { key: 'news', ko: '인사이트', en: 'Insights', href: '/ko/news/', subs: [['인사이트 · 소식', 'stories'], ['지원사업 공고', 'announcements'], ['자주 묻는 질문', 'faq']] },
+  { key: 'news', ko: newsKo, en: faqOnly ? 'FAQ' : 'Insights', href: '/ko/news/', subs: faqOnly ? [] : [...(posts.length ? [['인사이트 · 소식', 'stories']] : []), ...(site.showAnnouncements ? [['지원사업 공고', 'announcements']] : []), ['자주 묻는 질문', 'faq']] },
 ].filter((m) => m.key !== 'cases' || site.showCases);
 const pageTitle = title ? `${title} | 모아경영연구소` : '모아경영연구소 MOA Business Lab';
 ---
@@ -87,7 +91,7 @@ const pageTitle = title ? `${title} | 모아경영연구소` : '모아경영연�
         </div></div>
       <div class="links">
         <div><h5>회사</h5><a href="/ko/about/">회사소개</a><a href="/ko/approach/">수행 방식</a>{site.showCases && <a href="/ko/cases/">수행실적</a>}</div>
-        <div><h5>서비스</h5><a href="/ko/services/">컨설팅 서비스</a><a href="/ko/education/">교육 · 강의</a><a href="/ko/news/">인사이트</a></div>
+        <div><h5>서비스</h5><a href="/ko/services/">컨설팅 서비스</a><a href="/ko/education/">교육 · 강의</a><a href="/ko/news/">{newsKo}</a></div>
         <div><h5>연락</h5><a href="/ko/contact/">상담 신청</a>{site.instagram && <a href={site.instagram}>Instagram</a>}{site.threads && <a href={site.threads}>Threads</a>}{site.youtube && <a href={site.youtube}>YouTube</a>}<a href="/en/">English</a></div>
       </div>
     </div>

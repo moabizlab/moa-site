@@ -4,6 +4,10 @@ import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
 import edu from '../../data/education.json';
 import leaders from '../../data/leadership.json';
+import { isPh } from '../../lib/fmt.js';
+
+// hidden: true 인 강의는 나오지 않고, 대괄호로 시작하는 임시 값은 줄째 숨깁니다.
+const courses = edu.courses.filter((c) => !c.hidden);
 
 const instructors = leaders.filter((p) => p.instructor).map((p) => ({ name: p.name, title: p.titleKo, photo: p.photo, bio: p.bioKo }));
 ---
@@ -13,9 +17,9 @@ const instructors = leaders.filter((p) => p.instructor).map((p) => ({ name: p.na
   <div class="sub-sec" id="courses"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Courses</div><h2 class="h-sec">교육 <b>프로그램</b></h2></div></div>
     <div class="grid g3">
-      {edu.courses.map((c) => (
+      {courses.map((c) => (
         <div class="card"><Icon name="book" /><h3><T v={c.title} /></h3><p><T v={c.desc} /></p>
-          <dl class="dl" style="grid-template-columns:56px 1fr;gap:6px 12px;font-size:14px;margin-top:18px"><dt>대상</dt><dd><T v={c.audience} /></dd><dt>시간</dt><dd><T v={c.duration} /></dd><dt>강사</dt><dd><T v={c.instructor} /></dd></dl></div>
+          <dl class="dl" style="grid-template-columns:56px 1fr;gap:6px 12px;font-size:14px;margin-top:18px">{!isPh(c.audience) && <><dt>대상</dt><dd><T v={c.audience} /></dd></>}{!isPh(c.duration) && <><dt>시간</dt><dd><T v={c.duration} /></dd></>}<dt>강사</dt><dd><T v={c.instructor} /></dd></dl></div>
       ))}
     </div>
   </div></div>

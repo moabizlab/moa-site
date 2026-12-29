@@ -375,3 +375,11 @@ table.tbl{width:100%;border-collapse:collapse;font-size:15px}
 .g4 .card h3{font-size:18px;margin-top:16px}
 .person .mail{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--navy,#1A2B4C);border-bottom:1px solid currentColor;padding-bottom:1px}
 .person .mail:hover{color:#E05A36}
+.mail-guide{border:1px solid var(--line);border-radius:var(--r);padding:40px}
+.mail-guide h3{font-size:24px}
+.mail-guide p{color:var(--slate);line-height:1.75;margin-top:12px}
+.mail-guide ul{margin:22px 0 30px;padding:0;list-style:none;display:grid;gap:10px}
+.mail-guide li{position:relative;padding-left:18px;line-height:1.6}
+.mail-guide li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:#E05A36}
+.mail-guide .fine{font-size:13.5px;margin-top:22px}
+.mail-guide .fine a{text-decoration:underline}
