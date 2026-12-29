@@ -14,7 +14,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
 ---
 <Layout title="회사소개" active="about"
   sub={{ crumb: '회사소개', title: '회사<b>소개</b>', lead: '진단에서 실행까지 함께하는 경영컨설팅 회사, 모아경영연구소를 소개합니다.' }}
-  lnb={[['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['협업 기관', 'partners'], ['연혁', 'history'], ...(site.addressKo ? [['오시는 길', 'location']] : [])]}>
+  lnb={[['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['협업 기관', 'partners'], ...(site.showHistory ? [['연혁', 'history']] : []), ...(site.addressKo ? [['오시는 길', 'location']] : [])]}>
 
   <div class="sub-sec" id="greeting"><div class="wrap greet-grid">
     <div><div class="eyebrow"><span class="dash"></span>Message</div><h2 class="h-sec" set:html={rich(site.greetingTitleKo)} /></div>
@@ -53,7 +53,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
     <div class="partners">{partners.map((p) => <div class="partner"><small>{p.field}</small>{p.logo ? <><div class="logo"><img src={p.logo} alt={p.name} /></div><span class="nm">{p.name}</span></> : <><div class="logo"><b>{p.name}</b></div></>}</div>)}</div>
   </div></div>
 
-  <div class="sub-sec" id="history"><div class="wrap">
+  {site.showHistory && <div class="sub-sec" id="history"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>History</div><h2 class="h-sec"><b>연혁</b></h2></div></div>
     <div class="timeline">
       {years.map((y, i) => (
@@ -62,7 +62,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
         </ul></div>
       ))}
     </div>
-  </div></div>
+  </div></div>}
 
   {site.addressKo && (
   <div class="sub-sec bg-off" id="location"><div class="wrap">
