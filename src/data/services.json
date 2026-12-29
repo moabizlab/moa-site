@@ -123,22 +123,29 @@
     "icon": "globe",
     "titleKo": "수출 · 해외진출 컨설팅",
     "titleEn": "Export & Overseas Expansion",
-    "summaryKo": "어느 나라, 어떤 고객에게, 어떤 경로로 팔지를 정하고 수출을 처음 준비하는 기업이 단계별로 실행할 수 있는 계획을 세웁니다.",
-    "summaryEn": "We help first-time exporters choose target markets, customers and channels, and build a step-by-step entry plan.",
+    "summaryKo": "목표 시장과 바이어 선정부터 해외 발주처 벤더 등록, 입찰 서류, 현지 파트너 발굴까지 수출 현장 경험이 있는 전문위원과 함께 단계별로 준비합니다.",
+    "summaryEn": "From choosing target markets and buyers to vendor registration, pre-qualification documents and local partnerships, we prepare each step of going overseas with advisors who have worked in export markets.",
     "problems": [
       "내수는 자리 잡았는데 해외는 어디서부터 시작할지 모르겠다",
       "목표 국가와 바이어를 어떻게 정해야 할지 모르겠다",
+      "해외 발주처의 벤더 등록과 입찰 서류를 준비해 본 적이 없다",
       "수출 지원사업을 활용하고 싶은데 준비가 안 되어 있다"
     ],
     "items": [
-      "목표 시장 조사와 진출 국가 선정",
-      "해외 마케팅 · 판로 전략 수립",
-      "수출 지원사업 활용 계획과 준비"
+      "목표 시장 조사와 진출 국가 · 고객 선정",
+      "해외 바이어 · 현지 파트너 발굴과 매칭",
+      "해외 발주처 벤더 등록: 등록 서류 작성과 실사 대응",
+      "입찰 사전심사(PQ) 서류, 영문 회사소개와 제안 발표 자료 준비",
+      "해외영업 체계 구축: 영문 커뮤니케이션, 비즈니스 매너, 3개년 해외사업 계획",
+      "수출입 관세 · FTA 활용과 해외 계약 관련 이슈 정리",
+      "해외 마케팅 · 판로 전략과 글로벌 이커머스 활용",
+      "수출 지원사업 활용 계획, 해외진출 세미나와 임직원 교육"
     ],
     "outputs": [
       "해외시장 조사 보고서",
-      "해외진출 전략서",
-      "수출 실행 계획"
+      "해외진출 전략서 · 3개년 실행 계획",
+      "바이어 · 파트너 후보 목록",
+      "벤더 등록 · PQ 서류 일체"
     ]
   },
   {
