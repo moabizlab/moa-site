@@ -3,6 +3,10 @@ import Layout from '../../layouts/KoLayout.astro';
 import T from '../../components/T.astro';
 import cases from '../../data/cases.json';
 import track from '../../data/track.json';
+import site from '../../data/site.json';
+
+// 설정에서 '수행 사례 · 수행실적 보이기'를 끄면 이 페이지는 첫 페이지로 넘어갑니다.
+if (!site.showCases) return Astro.redirect('/ko/');
 
 const kinds = [...new Set(cases.map((c) => c.service))];
 const sorted = [...track].sort((a, b) => String(b.year).localeCompare(String(a.year)));
