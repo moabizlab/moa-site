@@ -13,7 +13,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
 ---
 <Layout title="회사소개" active="about"
   sub={{ crumb: '회사소개', title: '회사<b>소개</b>', lead: '진단에서 실행까지 함께하는 경영컨설팅 회사, 모아경영연구소를 소개합니다.' }}
-  lnb={[['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['자격 · 등록', 'credentials'], ['연혁', 'history'], ...(site.addressKo ? [['오시는 길', 'location']] : [])]}>
+  lnb={[['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['연혁', 'history'], ...(site.addressKo ? [['오시는 길', 'location']] : [])]}>
 
   <div class="sub-sec" id="greeting"><div class="wrap greet-grid">
     <div><div class="eyebrow"><span class="dash"></span>Message</div><h2 class="h-sec" set:html={rich(site.greetingTitleKo)} /></div>
@@ -42,15 +42,6 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
           <div class="ava">{p.photo ? <img src={p.photo} alt={p.name} /> : '사진'}</div>
           <div><div class="role"><T v={p.titleKo} /></div><h3><T v={p.name} /></h3><div class="field"><T v={p.roleKo} /></div><T tag="div" class="bio" v={p.bioKo} /></div>
         </div>
-      ))}
-    </div>
-  </div></div>
-
-  <div class="sub-sec bg-off" id="credentials"><div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Credentials</div><h2 class="h-sec">자격 · <b>등록</b></h2></div></div>
-    <div class="grid g3">
-      {approach.credentials.map((c) => (
-        <div class="card cred"><div class="doc">{c.image ? <img src={c.image} alt={c.title} /> : '증서 이미지'}</div><h3><T v={c.title} /></h3><p><T v={c.org} /></p></div>
       ))}
     </div>
   </div></div>

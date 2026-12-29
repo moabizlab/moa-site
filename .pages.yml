@@ -203,17 +203,6 @@ content:
               - { name: title, label: "형태", type: string }
               - { name: period, label: "기간", type: string }
               - { name: body, label: "설명", type: text }
-          - name: credentials
-            label: "자격 · 등록"
-            type: object
-            list: true
-            fields:
-              - { name: title, label: "자격 · 등록명", type: string }
-              - { name: org, label: "발급기관", type: string }
-              - name: image
-                label: "증서 이미지"
-                type: image
-                options: { path: public/uploads/docs }
           - name: principles
             label: "원칙"
             type: object

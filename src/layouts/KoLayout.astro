@@ -7,7 +7,7 @@ import services from '../data/services.json';
 const { title, active = '', sub = null, lnb = [], description } = Astro.props;
 // sub = { crumb, title(html), lead }
 const menu = [
-  { key: 'about', ko: '회사소개', en: 'About', href: '/ko/about/', subs: [['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['자격 · 등록', 'credentials'], ['연혁', 'history'], ...(site.addressKo ? [['오시는 길', 'location']] : [])] },
+  { key: 'about', ko: '회사소개', en: 'About', href: '/ko/about/', subs: [['인사말', 'greeting'], ['개요 · 이름의 의미', 'overview'], ['전문가', 'leadership'], ['연혁', 'history'], ...(site.addressKo ? [['오시는 길', 'location']] : [])] },
   { key: 'services', ko: '컨설팅 서비스', en: 'Services', href: '/ko/services/', subs: services.map((s) => [s.titleKo, s.id]) },
   { key: 'approach', ko: '수행 방식', en: 'Approach', href: '/ko/approach/', subs: [['MOA 방법론', 'method'], ['진행 절차', 'process'], ['계약 형태', 'engagements'], ['강점', 'why'], ['원칙', 'principles']] },
   { key: 'cases', ko: '수행실적', en: 'Track Record', href: '/ko/cases/', subs: [['수행 사례', 'cases'], ['수행실적', 'track-record']] },
