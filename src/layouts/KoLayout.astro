@@ -26,6 +26,11 @@ const pageTitle = title ? `${title} | 모아경영연구소` : '모아경영연�
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{pageTitle}</title>
+<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href}>
+<meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모아경영연구소 MOA Business Lab">
+<meta property="og:title" content={pageTitle}>
 <meta name="description" content={description || '모아경영연구소(MOA Business Lab)는 분야별 전문가가 함께하는 경영컨설팅 회사입니다. 경영진단, 사업모델, 마케팅 · 브랜드, 상품기획, 창업 · 사업화 컨설팅을 제공합니다.'}>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate icon" type="image/png" href="/favicon.png">
