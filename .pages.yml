@@ -109,7 +109,6 @@ content:
             options: { path: public/uploads/people }
           - { name: bioKo, label: "약력", type: text, description: "줄바꿈이 그대로 표시됩니다" }
           - { name: bioEn, label: "약력 (영문)", type: text }
-          - { name: instructor, label: "강사진에 표시", type: boolean }
 
   - name: pages
     label: "페이지 내용"
