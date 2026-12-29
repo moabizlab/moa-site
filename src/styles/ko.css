@@ -397,3 +397,4 @@ table.tbl{width:100%;border-collapse:collapse;font-size:15px}
 .topics{margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--line,#e6e9ef);list-style:none;font-size:14px;color:#55627a}
 .topics li{position:relative;padding-left:14px;margin:5px 0}
 .topics li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:#E05A36}
+.ini{font-size:34px;font-weight:700;color:#9aa5b8}

@@ -40,7 +40,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
     <div class="grid g2" style="gap:28px">
       {leaders.map((p) => (
         <div class="card person">
-          <div class="ava">{p.photo ? <img src={p.photo} alt={p.name} /> : '사진'}</div>
+          <div class="ava">{p.photo ? <img src={p.photo} alt={p.name} /> : <span class="ini">{p.name.slice(0, 1)}</span>}</div>
           <div><div class="role"><T v={p.titleKo} /></div><h3><T v={p.name} /></h3><div class="field"><T v={p.roleKo} /></div><T tag="div" class="bio" v={p.bioKo} />{p.email && <a class="mail" href={`mailto:${p.email}`}>{p.email}</a>}</div>
         </div>
       ))}
