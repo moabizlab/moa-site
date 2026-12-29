@@ -1,6 +1,34 @@
 [
-  { "no": "Book 1", "tag": "브랜드", "title": "Small Brand, Big Story", "subtitle": "Seven Questions to Answer Before You Spend a Dollar on Ads", "cover": "", "url": "" },
-  { "no": "Book 2", "tag": "데이터", "title": "Evidence Over Instinct", "subtitle": "Reading the numbers that show what your customers really do", "cover": "", "url": "" },
-  { "no": "Book 3", "tag": "마케팅", "title": "Test, Learn, Scale", "subtitle": "Running Small Marketing Experiments Before You Spend Big", "cover": "", "url": "" },
-  { "no": "Book 4", "tag": "영업", "title": "Ten Doors", "subtitle": "How Startup Founders Turn First Conversations into Loyal Customers", "cover": "", "url": "" }
+  {
+    "no": "Book 1",
+    "tag": "브랜드",
+    "title": "Small Brand, Big Story",
+    "subtitle": "Seven Questions to Answer Before You Spend a Dollar on Ads",
+    "cover": "/uploads/books/zero-to-customer-1.jpg",
+    "url": "https://www.amazon.com/dp/B0HVDSTZHT"
+  },
+  {
+    "no": "Book 2",
+    "tag": "데이터",
+    "title": "Evidence Over Instinct",
+    "subtitle": "Reading the numbers that show what your customers really do",
+    "cover": "/uploads/books/zero-to-customer-2.jpg",
+    "url": "https://www.amazon.com/dp/B0HTQ9PMVY"
+  },
+  {
+    "no": "Book 3",
+    "tag": "마케팅",
+    "title": "Test, Learn, Scale",
+    "subtitle": "Running Small Marketing Experiments Before You Spend Big",
+    "cover": "/uploads/books/zero-to-customer-3.jpg",
+    "url": "https://www.amazon.com/dp/B0HVNJ4NG4"
+  },
+  {
+    "no": "Book 4",
+    "tag": "영업",
+    "title": "Ten Doors",
+    "subtitle": "How Startup Founders Turn First Conversations into Loyal Customers",
+    "cover": "/uploads/books/zero-to-customer-4.jpg",
+    "url": "https://www.amazon.com/dp/B0HVXLRHCN"
+  }
 ]
