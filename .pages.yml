@@ -235,6 +235,7 @@ content:
         path: src/data/books.json
         list: true
         fields:
+          - { name: series, label: "시리즈 이름", type: string }
           - { name: no, label: "권 표시 (예: Book 1)", type: string }
           - { name: tag, label: "주제", type: string }
           - { name: title, label: "제목", type: string }

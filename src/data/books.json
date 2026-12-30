@@ -13,7 +13,8 @@
     ],
     "translators": [
       "김진철"
-    ]
+    ],
+    "series": "Zero to Customer"
   },
   {
     "no": "Book 2",
@@ -29,7 +30,8 @@
     ],
     "translators": [
       "김진철"
-    ]
+    ],
+    "series": "Zero to Customer"
   },
   {
     "no": "Book 3",
@@ -45,7 +47,8 @@
     ],
     "translators": [
       "김진철"
-    ]
+    ],
+    "series": "Zero to Customer"
   },
   {
     "no": "Book 4",
@@ -61,6 +64,21 @@
     ],
     "translators": [
       "김진철"
-    ]
+    ],
+    "series": "Zero to Customer"
+  },
+  {
+    "no": "Book 1",
+    "tag": "B2B 마케팅",
+    "title": "B2B Marketing Strategy",
+    "subtitle": "Discover the Market: From Market Research to Go-to-Market for Manufacturing, EPC, Distribution and Export",
+    "cover": "/uploads/books/b2b-marketing-strategy.jpg",
+    "url": "https://www.amazon.com/dp/B0HXTBG71W",
+    "authors": [
+      "안병훈",
+      "김진철"
+    ],
+    "translators": [],
+    "series": "From Market to Revenue"
   }
 ]

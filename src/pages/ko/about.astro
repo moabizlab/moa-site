@@ -59,10 +59,10 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
 
   <div class="sub-sec" id="books"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow"><span class="dash"></span>Books</div><h2 class="h-sec">저서 및 <b>활동</b></h2>
-      <p class="lead">스타트업 마케팅 실행서 Zero to Customer 시리즈 4권. 안병훈 · 김진혁 · 권혁 공저, Amazon Kindle · 페이퍼백.</p></div></div>
+      <p class="lead">모아경영연구소 전문가들이 쓴 책입니다. 책을 누르면 Amazon으로 연결됩니다.</p></div></div>
     <div class="books">{books.map((b) => { const Tag = b.url ? 'a' : 'div'; const attrs = b.url ? { href: b.url, target: '_blank', rel: 'noopener' } : {}; return <Tag class="book" {...attrs}>
       {b.cover ? <img class="cover" src={b.cover} alt={b.title} /> : <div class="cover txt"><small>ZERO TO CUSTOMER</small><b>{b.title}</b><span>{b.no}</span></div>}
-      <div class="meta"><small>{b.no} · {b.tag}</small><h3>{b.title}</h3><p>{b.subtitle}</p>{b.url && <span class="go">Amazon에서 보기</span>}</div></Tag>; })}</div>
+      <div class="meta"><small>{[b.series, b.no].filter(Boolean).join(" ")} · {b.tag}</small><h3>{b.title}</h3><p>{b.subtitle}</p><p class="by">{(b.authors || []).join(" · ")} 지음</p>{b.url && <span class="go">Amazon에서 보기</span>}</div></Tag>; })}</div>
   </div></div>
 
   {site.showHistory && <div class="sub-sec" id="history"><div class="wrap">
