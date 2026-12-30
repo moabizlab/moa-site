@@ -7,6 +7,7 @@ import site from '../../data/site.json';
 import services from '../../data/services.json';
 import approach from '../../data/approach.json';
 import leaders from '../../data/leadership.json';
+import books from '../../data/books.json';
 import partners from '../../data/partners.json';
 import cases from '../../data/cases.json';
 import { rich } from '../../lib/fmt.js';
@@ -119,7 +120,8 @@ const pad = (i) => String(i + 1).padStart(2, '0');
           {leaders.map((p) => (
             <a class="card person" href="/ko/about/#leadership" style="padding:22px 24px;grid-template-columns:84px 1fr;gap:20px">
               <div class="ava" style="width:84px">{p.photo ? <img src={p.photo} alt={p.name} /> : <span class="ini">{p.name.slice(0, 1)}</span>}</div>
-              <div><div class="role"><T v={p.titleKo} /></div><h3 style="margin-top:4px"><T v={p.name} /></h3><div class="field"><T v={p.roleKo} /></div><T tag="div" class="bio" v={String(p.bioKo).split('\n').slice(0, 2).join('\n')} /></div>
+              <div><div class="role"><T v={p.titleKo} /></div><h3 style="margin-top:4px"><T v={p.name} /></h3><div class="field"><T v={p.roleKo} /></div><T tag="div" class="bio" v={String(p.bioKo).split('\n').slice(0, 2).join('\n')} />
+              {books.filter((b) => (b.authors || []).includes(p.name)).length > 0 && <div class="pbooks mini"><small>저서</small><div class="row">{books.filter((b) => (b.authors || []).includes(p.name)).map((b) => <span class="pb" title={b.title}>{b.cover ? <img src={b.cover} alt={b.title} loading="lazy" /> : <b>{b.title}</b>}</span>)}</div></div>}</div>
             </a>
           ))}
         </div></div>
