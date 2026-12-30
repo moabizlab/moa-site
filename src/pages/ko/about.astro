@@ -43,7 +43,7 @@ const paras = String(site.greetingKo || '').split(/\n\s*\n/).filter(Boolean);
         <div class="card person">
           <div class="ava">{p.photo ? <img src={p.photo} alt={p.name} /> : <span class="ini">{p.name.slice(0, 1)}</span>}</div>
           <div><div class="role"><T v={p.titleKo} /></div><h3><T v={p.name} /></h3><div class="field"><T v={p.roleKo} /></div><T tag="div" class="bio" v={p.bioKo} />{p.email && <a class="mail" href={`mailto:${p.email}`}>{p.email}</a>}
-            {[['저서', books.filter((b) => (b.authors || []).includes(p.name))], ['옮긴 책 (한국어판)', books.filter((b) => (b.translators || []).includes(p.name))]].filter(([, list]) => list.length > 0).map(([label, list]) => (
+            {[['저서', books.filter((b) => (b.authors || []).includes(p.name))], ['옮긴 책 (한국어판)', site.showTranslatedBooks ? books.filter((b) => (b.translators || []).includes(p.name)) : []]].filter(([, list]) => list.length > 0).map(([label, list]) => (
               <div class="pbooks"><small>{label}</small><div class="row">{list.map((b) => { const Tag = b.url ? 'a' : 'span'; const attrs = b.url ? { href: b.url, target: '_blank', rel: 'noopener' } : {}; return <Tag class="pb" title={b.title} {...attrs}>{b.cover ? <img src={b.cover} alt={b.title} loading="lazy" /> : <b>{b.title}</b>}</Tag>; })}</div></div>
             ))}</div>
         </div>
