@@ -240,6 +240,8 @@ content:
           - { name: subtitle, label: "부제", type: string }
           - { name: cover, label: "표지 이미지", type: image }
           - { name: url, label: "아마존 주소", type: string }
+          - { name: authors, label: "저자 (전문가 이름과 똑같이)", type: string, list: true }
+          - { name: translators, label: "옮긴이 (전문가 이름과 똑같이)", type: string, list: true }
       - name: history
         label: "연혁"
         type: file

@@ -428,3 +428,9 @@ a.book:hover .cover{transform:translateY(-3px);transition:transform .2s}
 .book .go{margin-top:6px;font-size:12.5px}
 a.book{transition:border-color .2s}a.book:hover{border-color:#1A2B4C}a.book:hover .cover{transform:none}
 @media (max-width:900px){.books{grid-template-columns:1fr}.book .cover{width:60px}}
+.pbooks{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.pbooks small{display:block;font-size:12.5px;font-weight:600;color:#E05A36;margin-bottom:10px}
+.pbooks .row{display:flex;flex-wrap:wrap;gap:10px}
+.pbooks .pb{display:block;width:46px;flex:none}
+.pbooks .pb img{display:block;width:100%;aspect-ratio:5/8;object-fit:cover;border-radius:2px;box-shadow:0 3px 8px rgba(26,43,76,.16);transition:transform .2s}
+.pbooks a.pb:hover img{transform:translateY(-2px)}
