@@ -441,3 +441,18 @@ a.book{transition:border-color .2s}a.book:hover{border-color:#1A2B4C}a.book:hove
 .book .cover,.pbooks .pb img{aspect-ratio:auto;height:auto}
 .pbooks .row{align-items:flex-end}
 .book .meta .by{margin-top:4px;font-size:12.5px;color:#1A2B4C;font-weight:600}
+
+/* 전문가 사진 크기 */
+.person{grid-template-columns:176px 1fr;gap:28px}
+.person .ava{width:176px}
+.person.sum{padding:24px;grid-template-columns:124px 1fr;gap:22px}
+.person.sum .ava{width:124px}
+@media (max-width:1080px){.person{grid-template-columns:150px 1fr;gap:24px}.person .ava{width:150px}}
+@media (max-width:560px){.person{grid-template-columns:1fr;gap:18px}.person .ava{width:168px}.person.sum{grid-template-columns:104px 1fr;gap:18px;padding:20px}.person.sum .ava{width:104px}}
+.tall .person.sum{display:block;padding:0;overflow:hidden}
+.tall .person.sum .ava{width:100%;border-radius:0}
+.tall .person.sum > div:last-child{padding:20px 22px 22px}
+.tall .person.sum h3{font-size:20px}
+.tall .person.sum .bio{font-size:14px}
+.tall .person.sum .ava img{object-position:center top}
+@media (max-width:560px){.tall .person.sum .ava{aspect-ratio:1/1}}
